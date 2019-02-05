@@ -43,7 +43,7 @@ _It let us know some mechanisms like_
 
 3-Tricks to clean shoe
 
-Here are the DIY videos we referred from YouTube.
+**Here are the DIY videos we referred from YouTube.**
 
 
 **1:** 
