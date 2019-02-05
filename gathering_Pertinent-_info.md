@@ -37,17 +37,30 @@ Yes we did go through many DIY projects but none of these we fully automated . b
 
 _It let us know some mechanisms like_
 
-1-Arm
+1-Robot arm 
 
 2-Brush positions and way of movement
 
+3-Tricks to clean shoe
+
 Here are the DIY videos we referred from YouTube.
 
-https://www.youtube.com/watch?v=ZCJuLRlH1b8
 
+**1:** 
 https://www.youtube.com/watch?v=PAsr8fKXAJA
 
+![](https://user-images.githubusercontent.com/47130691/52265279-b65eb900-2959-11e9-99d0-e01d62f16040.PNG)
+
+From this DIY project we got an idea to make a rotating brush which we can attach to the end of the robot arm. With this we can get exempted from putting a moving brush.
+  
+
+**2:**
 https://www.youtube.com/watch?v=z81hJBOYDMo
+
+![](https://user-images.githubusercontent.com/47130691/52265280-b6f74f80-2959-11e9-831d-f0a6376cd898.PNG)
+
+This is basically a hand held machine with which we can clean the shoe surface.
+This is quiet similar to the above mentioned DIY project .
 
 
 ### 4.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details include working principle, constructions, interaction aspects).
