@@ -125,7 +125,7 @@ Here is the approximated calculation of amount required for our project,
 |2|Servo Motors|5|2500|
 |3|IR sensor|1|100|
 |4|Other Small components|-|1000|
-||Total||4500|
+||Total||Rs.4500|
 
 
 
