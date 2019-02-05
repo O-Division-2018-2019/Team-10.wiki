@@ -72,7 +72,7 @@ We will attach a brush or spongeto the arm which helps to clean the shoe surface
 ### 5.
 |Sl. no.| Components and Parts| Mechanical components and working principle|Link|
 |-------|---------------------|--------------------------------------------|----|
-|1|Arduino|-|https://www.arduino.cc/|
+|1|Arduino|ATmega328 IC|https://www.arduino.cc/|
 |2|Servo|Pulse width modulation signals|https://circuitdigest.com/article/servo-motor-basics|
 |3|Robot Arm structural support|-|-|
 |4|Infrared sensor| Infrared radiation|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/|
