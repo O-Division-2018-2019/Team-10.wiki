@@ -1,6 +1,6 @@
 # Gathering Pertinent Information 
 ### 1.	What kind of information sources are to be searched?
-Our team has collected some information about the automatic shoe polishing robot  from the internet  .This consists websites like Wikipedia YouTube and other leading platforms.
+Our team has collected some information about the automatic shoe polishing robot from the internet  .This consists websites like Wikipedia YouTube and other leading platforms.
  We saw YouTube channels and Wikipedia showing a robot of the same kind named UR5.
  
  This is a project robot developed by the students which automatically detects and cleans the shoe. This has a 4 axis arm  which precisely detects the ends and edges for a more detailed cleaning.          
