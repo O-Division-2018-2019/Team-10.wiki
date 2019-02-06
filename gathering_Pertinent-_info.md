@@ -77,7 +77,7 @@ We will attach a brush or spongeto the arm which helps to clean the shoe surface
 |3|Robot Arm structural support|-|-|
 |4|Infrared sensor| Infrared radiation|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/|
 |5|DC motor|Electro magnetic induction|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html|
-
+|
 ### 6.	What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 
  **a: Dynamic polishing machine :** This can be used by placing our shoes in the machine and changing the orientation of our foot hence the shoe. This machine has two rollers rotating at high rpm and we must keep our fool into the machine so as to touch the shoe surface to the rollers.
