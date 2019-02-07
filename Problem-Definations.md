@@ -108,11 +108,12 @@ A specific action that a designed device or system is expected to do (perform). 
 A function involves the following two components.
 • An action verb
 • A noun representing the object on which the action verb takes place
-Some of the functions of the shoe polishing machine are
+
+**Some of the functions of the shoe polishing machine are**
 1.	The machine should notify the user after completion of the polishing process.
-2.	The machine should be water resistant.
-3.	The machine should have some basic colours installed in it that are used by the customer.
-4.	The machine should be movable.
+2.	The machine should give a notification when polish box is about to go empty.
+3.	The machine should start automatically when the shoe is placed on it.
+4.	The machine should display the time remaining for the completion of the polishing process.
 
 
 ### Revised Problem definition: “Design a shoe polishing machine which is affordable, water resistant, movable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning with some basic colours required by the customer installed in it and the machine should notify after completion of the polishing process”. The size of the machine should not exceed the dimension 28*8*10 inches, weight of the machine should not exceed 4kg and the machine should be fully automatic working on battery ”
