@@ -22,9 +22,9 @@
 |Should the machine work on power or battery?||
 |What should be the weight of the machine?||
 |what kind of operation do you need?(automatic/manual)||
-|	Do you want the machine to be waterproof?|Establish functions|
-|	Do you want the machine to be static or moveable?|
-|	Do you want some basic colors used by the customers to be installed in the machine?||
+|	Do you want the machine to start all by itself when the presence of a shoe is detected|Establish functions|
+|	Do you want some information about when to get a new polish box|
+|	Do you want the machine to have a display board to display some needful information||
 |4.	Do you want any notification after the completion of the polishing process?||
 
 ### Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
