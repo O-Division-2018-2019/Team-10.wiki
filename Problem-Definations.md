@@ -19,9 +19,8 @@
 |Do you want to improve the shining of the shoe?||
 |Do you want to reduce the time of the charger?|
 |What should be the size of the machine?|Identifying the constraints|
-|Should the machine work on power or battery?||
+|Should the machine have a powerbackup||
 |What should be the weight of the machine?||
-|what kind of operation do you need?(automatic/manual)||
 |	Do you want the machine to start all by itself when the presence of a shoe is detected|Establish functions|
 |	Do you want some information about when to get a new polish box|
 |	Do you want the machine to have a display board to display some needful information like time remaining and others||
