@@ -78,6 +78,53 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |Reduce human effort	|0|	0|	0|	0|	0|	****|	0|
 
 
+### Goals can be ranked in order of decreasing value of importance 
+1. Reduce material waste and damage due to hard polish.
+2. Improve the quality of polishing.
+3. Improve shinning of the shoe.
+4. Machine is affordable.
+5. Reduce the time of operation.
+6. Reduce human effort.
+
+
+_Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows_
+
+
+### “Design a shoe polishing machine which is affordable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning ”.
+
+### 1.3 Identify constraints
+1.	The size of the machine should not exceed this dimension  i.e 28*8*10 inch.
+2.	The weight of the machine should not exceed 4kg.
+3.	The machine should work on battery.
+4.	The machine should be fully automatic.
+
+
+### Revised Problem definition: “Design a shoe polishing machine which is affordable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning”. The size of the machine should not exceed the dimension 28*8*10 inches, weight of the machine should not exceed 4kg and the machine should be fully automatic working on battery ”
+
+
+
+### 1.4 Establish functions 
+A specific action that a designed device or system is expected to do (perform). Functions should consider ‘what’ the product does (the problem) and not ‘how’ it does it (solution). 
+A function involves the following two components.
+• An action verb
+• A noun representing the object on which the action verb takes place
+Some of the functions of the shoe polishing machine are
+1.	The machine should notify the user after completion of the polishing process.
+2.	The machine should be water resistant.
+3.	The machine should have some basic colours installed in it that are used by the customer.
+4.	The machine should be movable.
+
+
+### Revised Problem definition: “Design a shoe polishing machine which is affordable, water resistant, movable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning with some basic colours required by the customer installed in it and the machine should notify after completion of the polishing process”. The size of the machine should not exceed the dimension 28*8*10 inches, weight of the machine should not exceed 4kg and the machine should be fully automatic working on battery ”
+
+
+
+
+
+
+
+
+
 
 
 
