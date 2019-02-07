@@ -22,7 +22,6 @@
 ||Identifying the constraints|
 |What should be the size of the machine?||
 |What is the time required to complete the project|
-|Should the machine have a powerbackup||
 |What should be the weight of the machine?||
 ||Establish functions|
 |	Do you want the machine to start all by itself when the presence of a shoe is detected|
@@ -119,10 +118,11 @@ A function involves the following two components.
 2.	The machine should give a notification when polish box is about to go empty.
 3.	The machine should start automatically when the shoe is placed on it.
 4.	The machine should display the time remaining for the completion of the polishing process.
-
+5.      The machine should have a power backup to work in times of power shut down.
 
 ### Revised Problem definition: Design a shoe polishing machine which is affordable and which has reduced material  waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning. The size of the machine should not exceed the dimension 28*8*10 inches, weight of the machine should not exceed 4kg and time required to complete the project should be less than 50 days and the project should not cost more than Rs. 5000.The machine should notify the user after completion of the polishing process and The machine should give a notification when polish box is about to go empty. The machine should start automatically when the shoe is placed on it amd it should also
-display the time remaining for the completion of the polishing process.
+display the time remaining for the completion of the polishing process and also the machine should have a power backup to work in times of power shut down.
+
 
  
 
