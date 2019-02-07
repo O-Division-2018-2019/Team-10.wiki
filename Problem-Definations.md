@@ -93,15 +93,13 @@ _Based on the information gathered through interaction with client, initial surv
 ### “Design a shoe polishing machine which is affordable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning ”.
 
 ### 1.3 Identify constraints
-1.	The size of the machine should not exceed this dimension  i.e 28*8*10 inch.
+1.	The size of the machine should not exceed this dimension  i.e.  28*8*10 inch.
 2.	The weight of the machine should not exceed 4kg.
-3.	What will be the size of the shoe it can polish.
-4.	What is the time required to complete the process.
+3.      The project cost must not exceed Rs.5000.
+4.	The time required to complete the project should be less than 50 days
 
 
-### Revised Problem definition: “Design a shoe polishing machine which is affordable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning”. The size of the machine should not exceed the dimension 28*8*10 inches, weight of the machine should not exceed 4kg and the machine should be fully automatic working on battery ”
-
-
+### Revised Problem definition: Design a shoe polishing machine which is affordable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning. The size of the machine should not exceed the dimension 28*8*10 inches, weight of the machine should not exceed 4kg and time required to complete the project should be less than 50 days and the project should not cost more than Rs. 5000.
 
 ### 1.4 Establish functions 
 A specific action that a designed device or system is expected to do (perform). Functions should consider ‘what’ the product does (the problem) and not ‘how’ it does it (solution). 
@@ -109,7 +107,7 @@ A function involves the following two components.
 • An action verb
 • A noun representing the object on which the action verb takes place
 
-**Some of the functions of the shoe polishing machine are**
+### Some of the functions of the shoe polishing machine are
 1.	The machine should notify the user after completion of the polishing process.
 2.	The machine should give a notification when polish box is about to go empty.
 3.	The machine should start automatically when the shoe is placed on it.
