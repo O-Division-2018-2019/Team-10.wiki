@@ -93,7 +93,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows 
 
-### Problem Definition
+### Problem Definition(1.1):
  
 ### “Design a shoe polishing machine which is affordable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning ”.
 
