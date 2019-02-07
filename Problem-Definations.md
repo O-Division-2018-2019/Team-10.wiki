@@ -24,7 +24,7 @@
 |what kind of operation do you need?(automatic/manual)||
 |	Do you want the machine to start all by itself when the presence of a shoe is detected|Establish functions|
 |	Do you want some information about when to get a new polish box|
-|	Do you want the machine to have a display board to display some needful information||
+|	Do you want the machine to have a display board to display some needful information like time remaining and others||
 |4.	Do you want any notification after the completion of the polishing process?||
 
 ### Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
@@ -42,12 +42,12 @@
 |7.	It should last long	|Durability|
 |8.	It should be of some avg. size	|28 * 8 * 10 inch in dimension|
 |9.  It should be of some avg. weight	| 4kg|
-|10. What will be the time required to complete the project	|50 days or less|
-|11. Should the machine have a power backup so that it can be used when there is a power cut down	|Machine should have a power backup.|
-|12. Should the machine give a warning when the posih box is going empty 	|Yes the machine should give a warning|
-|13. Is a display necessary to display the time remaining for the polish to get completed.|Yes a display is quiet necessary to display the ETR.|
-|14. Should the machine start  by itself when the user places the shoe on it|	Yes it should start automatically when a shoe is detected|
-|15. What about  a notification after the completion of the polishing process.	|The user should get notified after the completion of the polishing process.|
+|10. Time required to complete the project	|50 days or less|
+|11.   Power backup so that it can be used when there is a power cut down	|Machine should have a power backup.|
+|12.  Warning about when the posih box is going empty 	|Yes the machine should give a warning|
+|13. Display the time remaining for the polish to get completed.|Yes a display is quiet necessary to display the ETR.|
+|14. Automated startup|	Yes it should start automatically when a shoe is detected on it|
+|15. Notification after the completion of the polishing process.	|The user should get notified after the completion of the polishing process.|
 
 ### 1.1	Prepare a list of design objective
 
