@@ -19,7 +19,7 @@
 |Do you want to combine the operation like cleaning and polishing?|
 |Do you want the machine to last longer with zero maintenance?||
 |Do you want to improve the shining of the shoe?||
-|Do you want to reduce the time of the charger?|
+|Do you want to reduce the time of the operation?|
 ||**Identifying the constraints**|
 |What will be the sizes it can polish||
 |What should be the size of the machine?||
