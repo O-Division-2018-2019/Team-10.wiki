@@ -21,16 +21,16 @@
 |Do you want to improve the shining of the shoe?||
 |Do you want to reduce the time of the operation?|
 ||**Identifying the constraints**|
-|What will be the sizes it can polish||
+|What will be the sizes it can polish?||
 |What should be the size of the machine?||
-|What is the time required to complete the project|
+|What is the time required to complete the project?|
 |What should be the weight of the machine?||
 ||**Establish functions**|
-|	Do you want the machine to start all by itself when the presence of a shoe is detected|
-|	Do you want some information about when to get a new polish box|
-|	Do you want the machine to have a display board to display some needful information like time remaining and others||
+|	Do you want the machine to start all by itself when the presence of a shoe is detected?|
+|	Do you want some information about when to get a new polish box?|
+|	Do you want the machine to have a display board to display some needful information like time remaining and others?||
 |	Do you want any notification after the completion of the polishing process?||
-|Do you want the machine to have a power backup||
+|Do you want the machine to have a power backup?||
 
 ### Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 
