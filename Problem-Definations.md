@@ -68,14 +68,14 @@ f.	To reduce human effort.
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
-|Goals	|Affordable|Reduce material waste and damage |Quality |Time |Improve shinning|Reduce human effort	|Score|
+|Goals	|Affordable|Material waste & damage |Quality |Time |Improve shinning|Reduce human effort	|Score|
 |-------|----------|---------------------------------|----------------------------|------------------------|----------------------|-----------------------|-----|
-|Affordable	|****|	0	|0	|1|	0|	1|	2|
-|Reduce material waste and damage	|1|	****|	1|	1 	|1|1	|5|
-| Quality 	|1	|0	|****|	1	|1	|1	|4|
-|Time |	0|	0|	0|	****|	0|	1|	1|
-|Improve shinning|	1|	0|	0|	1|	****|	1|	3|
-|Reduce human effort	|0|	0|	0|	0|	0|	****|	0|
+|**Affordable**	|****|	0	|0	|1|	0|	1|	2|
+|**Material waste & damage**	|1|	****|	1|	1 	|1|1	|5|
+| **Quality 	**|1	|0	|****|	1	|1	|1	|4|
+|**Time **|	0|	0|	0|	****|	0|	1|	1|
+|**Improve shinning**|	1|	0|	0|	1|	****|	1|	3|
+|**Reduce human effort**	|0|	0|	0|	0|	0|	****|	0|
 
 
 ### Goals can be ranked in order of decreasing value of importance 
@@ -95,7 +95,7 @@ _Based on the information gathered through interaction with client, initial surv
 ### 1.3 Identify constraints
 1.	The size of the machine should not exceed this dimension  i.e 28*8*10 inch.
 2.	The weight of the machine should not exceed 4kg.
-3.	The machine should work on battery.
+3.	What will be the size of the shoe it can polish
 4.	The machine should be fully automatic.
 
 
