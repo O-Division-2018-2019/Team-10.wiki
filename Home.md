@@ -1,6 +1,6 @@
 # Gathering Pertinent Information 
 ### 1.	What kind of information sources are to be searched?
-Our team has collected some information about the automatic shoe polishing robot from the internet  .This consists websites like Wikipedia YouTube and other leading platforms.
+Our team has collected some information about the automatic shoe polishing robot  from the internet  .This consists websites like Wikipedia YouTube and other leading platforms.
  We saw YouTube channels and Wikipedia showing a robot of the same kind named UR5.
  
  This is a project robot developed by the students which automatically detects and cleans the shoe. This has a 4 axis arm  which precisely detects the ends and edges for a more detailed cleaning.          
@@ -62,6 +62,56 @@ https://www.youtube.com/watch?v=z81hJBOYDMo
 This is basically a hand held machine with which we can clean the shoe surface.
 This is quiet similar to the above mentioned DIY project .
 
+**3.**
+
+https://www.youtube.com/watch?v=sZUfmhw-Zkc&feature=youtu.be
+
+![](https://user-images.githubusercontent.com/47130691/52361212-b945d080-2a63-11e9-952b-0c878488b4dc.PNG)
+
+From this we get an idea to make a robot arm. 
+
+**4.**
+
+https://www.youtube.com/watch?v=P2r9U4wkjcc
+
+![](https://user-images.githubusercontent.com/47130691/52361214-b9de6700-2a63-11e9-8935-a780211745a9.PNG)
+
+Robot arm mechanism.
+
+**5.**
+
+https://youtu.be/WOCrXYIX7e4
+
+This is sort of a dynamic shoe polishing machine and it is home made.
+
+![](https://user-images.githubusercontent.com/47130691/52361217-ba76fd80-2a63-11e9-9d5f-914e16c85519.PNG)
+
+
+**6.**
+
+https://youtu.be/Km00YVNAcXM
+
+![](https://user-images.githubusercontent.com/47130691/52361222-bb0f9400-2a63-11e9-9507-bd05c94e0c69.PNG)
+
+This has just a motor with a brush attached to it and be position our shoes to clean it.
+
+**7.**
+
+https://youtu.be/624lhLrIQXQ
+
+![](https://user-images.githubusercontent.com/47130691/52361224-bba82a80-2a63-11e9-82d5-f39a111222d9.PNG)
+
+A hand held cleaning machine.
+
+**8.**
+
+https://youtu.be/sdw72hzQxdY
+
+Home made shoe polishing brush with multiple brushes for faster cleaning.
+
+
+
+![](https://user-images.githubusercontent.com/47130691/52362706-2a3ab780-2a67-11e9-972c-d401a0bfa4fb.PNG)
 
 ### 4.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details include working principle, constructions, interaction aspects).
 
@@ -77,7 +127,7 @@ We will attach a brush or spongeto the arm which helps to clean the shoe surface
 |3|Robot Arm structural support|-|-|
 |4|Infrared sensor| Infrared radiation|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/|
 |5|DC motor|Electro magnetic induction|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html|
-|
+
 ### 6.	What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 
  **a: Dynamic polishing machine :** This can be used by placing our shoes in the machine and changing the orientation of our foot hence the shoe. This machine has two rollers rotating at high rpm and we must keep our fool into the machine so as to touch the shoe surface to the rollers.
