@@ -49,6 +49,35 @@
 |14. Since every customer will not wear the same colour shoes it’s better if some basic colours are installed in the machine.|	Some of the basic colours used by the customer should be installed in the machine.|
 |15. It’s better to have a notification after the completion of the polishing process.	|The user should get notified after the completion of the polishing process.|
 
+### 1.1	Prepare a list of design objective
+
+a.	Machine must be affordable.
+
+b.	Reduce the material waste and damage due to hard polish.
+
+c.	Improve the quality of polishing the shoe.
+
+d.	Reduce the time of operation.
+
+e.	To improve shinning of the shoe.
+
+f.	To reduce human effort.
+
+
+### 1.2 Prioritize the identified design objectives
+
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
+
+|Goals	|Affordable|Reduce material waste and damage |Improve quality of polishing|Reduce time of operation|Improve shinning|Reduce human effort	|Score|
+|-------|----------|---------------------------------|----------------------------|------------------------|----------------------|-----------------------|-----|
+|Affordable	|****|	0	|0	|1|	0|	1|	2|
+|Reduce material waste and damage	|1|	****|	1|	1 	|1|1	|5|
+|Improve quality of polishing	|1	|0	|****|	1	|1	|1	|4|
+|Reduce time of operation|	0|	0|	0|	****|	0|	1|	1|
+|Improve shinning|	1|	0|	0|	1|	****|	1|	3|
+|Reduce human effort	|0|	0|	0|	0|	0|	****|	0|
+
+
 
 
 
