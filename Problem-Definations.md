@@ -11,7 +11,7 @@
 
 |Questions such as|This question helps the designer to|
 |-----------------|-----------------------------------|
-||Identify client’s objective|
+||**Identify client’s objective**|
 |	What kind of shoes is required for the polish?|
 |	How much can it cost?||
 |	Do you want to reduce the damage and the material waste that generally occurs due to polishing?||
@@ -20,12 +20,12 @@
 |Do you want the machine to last longer with zero maintenance?||
 |Do you want to improve the shining of the shoe?||
 |Do you want to reduce the time of the charger?|
-||Identifying the constraints|
+||**Identifying the constraints**|
 |What will be the sizes it can polish||
 |What should be the size of the machine?||
 |What is the time required to complete the project|
 |What should be the weight of the machine?||
-||Establish functions|
+||**Establish functions**|
 |	Do you want the machine to start all by itself when the presence of a shoe is detected|
 |	Do you want some information about when to get a new polish box|
 |	Do you want the machine to have a display board to display some needful information like time remaining and others||
