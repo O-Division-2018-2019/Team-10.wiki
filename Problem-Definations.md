@@ -68,14 +68,15 @@ f.	To reduce human effort.
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
-|Goals	|Affordable|Reduce material waste and damage |Improve quality of polishing|Reduce time of operation|Improve shinning|Reduce human effort	|Score|
+|Goals	|Affordable|Reduce material waste and damage |Quality |Time |Improve shinning|Reduce human effort	|Score|
 |-------|----------|---------------------------------|----------------------------|------------------------|----------------------|-----------------------|-----|
 |Affordable	|****|	0	|0	|1|	0|	1|	2|
 |Reduce material waste and damage	|1|	****|	1|	1 	|1|1	|5|
-|Improve quality of polishing	|1	|0	|****|	1	|1	|1	|4|
-|Reduce time of operation|	0|	0|	0|	****|	0|	1|	1|
+| Quality 	|1	|0	|****|	1	|1	|1	|4|
+|Time |	0|	0|	0|	****|	0|	1|	1|
 |Improve shinning|	1|	0|	0|	1|	****|	1|	3|
 |Reduce human effort	|0|	0|	0|	0|	0|	****|	0|
+
 
 
 
