@@ -91,9 +91,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 5. Reduce the time of operation.
 6. Reduce human effort.
 
-
-_Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows_
-
+### Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows 
 
 ### “Design a shoe polishing machine which is affordable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning ”.
 
@@ -108,7 +106,9 @@ _Based on the information gathered through interaction with client, initial surv
 4.	The time required to complete the project should be less than 50 days
 
 
-### Revised Problem definition: Design a shoe polishing machine which is affordable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning. The size of the machine should not exceed the dimension 28*8*10 inches, weight of the machine should not exceed 4kg and time required to complete the project should be less than 50 days and the project should not cost more than Rs. 5000.
+### Revised Problem definition(1.2):
+ 
+### "Design a shoe polishing machine which is affordable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning. The size of the machine should not exceed the dimension 28*8*10 inches, weight of the machine should not exceed 4kg and time required to complete the project should be less than 50 days and the project should not cost more than Rs. 5000."
 
 ### 1.4 Establish functions 
 A specific action that a designed device or system is expected to do (perform). Functions should consider ‘what’ the product does (the problem) and not ‘how’ it does it (solution). 
