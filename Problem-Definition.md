@@ -91,8 +91,10 @@ Priority among various objectives is set through a technique called Pair-wise Co
 5. Reduce the time of operation.
 6. Reduce human effort.
 
-### Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows 
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows 
 
+### Problem Definition
+ 
 ### “Design a shoe polishing machine which is affordable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning ”.
 
 ### 1.3 Identify constraints
