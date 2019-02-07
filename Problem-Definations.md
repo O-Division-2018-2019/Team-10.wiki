@@ -42,12 +42,12 @@
 |7.	It should last long	|Durability|
 |8.	It should be of some avg. size	|28 * 8 * 10 inch in dimension|
 |9.  It should be of some avg. weight	| 4kg|
-|10. To reduce man power it should be fully automatic	|Automatic|
-|11. The machine should work on battery so that even when there is lack of electricity the shoe polish machine can be used.	|Machine should work on battery.|
-|12. In order to prevent damage of the machine it’s necessary that the machine is water resistant.	|Machine should be water resistant.|
-|13. If the machine is movable we can keep the machine where it’s necessary.|	Machine should be movable.|
-|14. Since every customer will not wear the same colour shoes it’s better if some basic colours are installed in the machine.|	Some of the basic colours used by the customer should be installed in the machine.|
-|15. It’s better to have a notification after the completion of the polishing process.	|The user should get notified after the completion of the polishing process.|
+|10. What will be the time required to complete the project	|50 days or less|
+|11. Should the machine have a power backup so that it can be used when there is a power cut down	|Machine should have a power backup.|
+|12. Should the machine give a warning when the posih box is going empty 	|Yes the machine should give a warning|
+|13. Is a display necessary to display the time remaining for the polish to get completed.|Yes a display is quiet necessary to display the ETR.|
+|14. Should the machine start  by itself when the user places the shoe on it|	Yes it should start automatically when a shoe is detected|
+|15. What about  a notification after the completion of the polishing process.	|The user should get notified after the completion of the polishing process.|
 
 ### 1.1	Prepare a list of design objective
 
@@ -94,7 +94,7 @@ _Based on the information gathered through interaction with client, initial surv
 
 ### 1.3 Identify constraints
 
-1.	The size of the machine should not exceed this dimension  i.e.  28*8*10 inch.
+1.	The size of the machine should not exceed this dimension  i.e.  28 * 8 * 10 inch.
 
 2.	The weight of the machine should not exceed 4kg.
 
