@@ -72,8 +72,8 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |-------|----------|---------------------------------|----------------------------|------------------------|----------------------|-----------------------|-----|
 |**Affordable**	|****|	0	|0	|1|	0|	1|	2|
 |**Material waste & damage**	|1|	****|	1|	1 	|1|1	|5|
-| **Quality 	**|1	|0	|****|	1	|1	|1	|4|
-|**Time **|	0|	0|	0|	****|	0|	1|	1|
+| **Quality**|1	|0	|****|	1	|1	|1	|4|
+|**Time**|	0|	0|	0|	****|	0|	1|	1|
 |**Improve shinning**|	1|	0|	0|	1|	****|	1|	3|
 |**Reduce human effort**	|0|	0|	0|	0|	0|	****|	0|
 
@@ -95,8 +95,8 @@ _Based on the information gathered through interaction with client, initial surv
 ### 1.3 Identify constraints
 1.	The size of the machine should not exceed this dimension  i.e 28*8*10 inch.
 2.	The weight of the machine should not exceed 4kg.
-3.	What will be the size of the shoe it can polish
-4.	The machine should be fully automatic.
+3.	What will be the size of the shoe it can polish.
+4.	What is the time required to complete the process.
 
 
 ### Revised Problem definition: “Design a shoe polishing machine which is affordable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning”. The size of the machine should not exceed the dimension 28*8*10 inches, weight of the machine should not exceed 4kg and the machine should be fully automatic working on battery ”
