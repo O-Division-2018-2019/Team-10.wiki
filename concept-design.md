@@ -3,19 +3,20 @@
 ## Inputs and Outputs of a system
 |  Inputs   |    Outputs  |
 |-----------|-------------|
-|1. electrical energy |  mechanical energy  |
-|2. shoe polish       | polished shoe       |
-|3. size of shoe      |notifications        |
+|1. Electrical energy |  Mechanical energy  |
+|2. Shoe polish       | Polished shoe       |
+|3. Size of shoe      |Notifications        |
 ## Black box
 ![screenshot 9](https://user-images.githubusercontent.com/47131221/52959138-897bbe80-33bb-11e9-87ea-d2014ec3599f.png)
 ## Functions of the system
 1. Shoe identification.
 2. Shoe cleaning.
 3. Polishing shoe.
-4. Display the shoe.
+4. Completion notification.
+
 ## User action and system behavior.
 
-|      |shoe identification|                 |
+|      |Shoe identification|                 |
 |------|-------------------|-----------------|
 |steps |User action    |System behavior  |
 |1.    | Place the shoe|                 |
@@ -26,26 +27,26 @@
 |6.    | Input size of the shoe|               |
 |7.    |                       |read size of the shoe|
 
-|      |shoe cleaning    |                |
+|      |Shoe cleaning    |                |
 |------|-----------------|----------------|
-|steps |User action      |System behavior  |
-|1.    |                 | clean the dirt |
-|2.    |                 | dispense the dirt|
+|Steps |User action      |System behavior  |
+|1.    |                 | Clean the dirt |
+|2.    |                 | Dispense the dirt|
 
 |      |Polishing the shoe|                |
 |------|------------------|----------------|
 |steps |User action       |System behavior |
-|1.    |                  |load the shoe polish|
-|2.    |                  |extract the shoe polish|
-|3.    |                  |spread the shoe polish over the shoe|
-|4.    |                  |polish the shoe  |
+|1.    |                  |Load the shoe polish|
+|2.    |                  |Extract the shoe polish|
+|3.    |                  |Spread the shoe polish over the shoe|
+|4.    |                  |Polish the shoe  |
 
 |      |Display the shoe  |                |
 |------|------------------|----------------|
-|steps |User action       |System behavior |
+|Steps |User action       |System behavior |
 |1.    |                  |Notify the user that polishing process is completed|
-|2.    |                  |dispense the shoe |
-|3.    |collect the shoe  |                  |
+|2.    |                  |Dispense the shoe |
+|3.    |Collect the shoe  |                  |
 ## Functional tree
 ![screenshot 8](https://user-images.githubusercontent.com/47131221/52957985-107b6780-33b9-11e9-9cf1-d0cb5e85043c.png)
 
@@ -54,10 +55,10 @@
 ## Morphological Chart
 |Function  |Mean1  |Mean2  |Mean3  |Mean4  |
 |----------|-------|-------|-------|-------|
-|1.sense the shoe| Infrared sensors|capacitive proximity sensors |photoelectric sensors| ultrasonic sensors|
-|2. clean the dirt|shoe wiper    |vacuum pump   |shoe bristle brush|Duster |
-|3. polishing shoes |horse hair brush|suede and nubuck|combined(hard and soft)|nylon brushes|
-|4.notifications|burglar alarm|led light|LCD display|Buzzer| 
+|1.Sense the shoe| Infrared sensors|Capacitive proximity sensors |Photoelectric sensors| Ultrasonic sensors|
+|2. Clean the dirt|Shoe wiper    |Vacuum pump   |Shoe bristle brush|Duster |
+|3. Polishing shoes |Horse hair brush|Suede and nubuck|Combined(hard and soft)|Nylon brushes|
+|4.Notifications|Burglar alarm|Led light|LCD display|Buzzer| 
    ## Four conceptual models
 Concept 1
 ![img_20190219_081446](https://user-images.githubusercontent.com/47131221/52986799-da70ce80-341e-11e9-9f59-7c8f355ca2a1.JPG)       
