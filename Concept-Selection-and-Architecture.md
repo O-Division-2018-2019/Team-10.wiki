@@ -10,7 +10,7 @@
 |4.     | Dispense the shoe    |
 
 
-       ## Subsystem 1
+### Subsystem 1
 |                     |Subsystem 1|          |            |
 |---------------------|-----------|----------|------------|
 |                     |Subsystem 2|Subsystem 3|Subsystem 4|
@@ -19,14 +19,14 @@
 |Data Interaction     |     no    |           |           |
 |Spatial Interaction  |     no    |           |           |
 
-Explanation:
+**Explanation:**
 There is a energy interaction between subsystem 1 and 2 because after the shoe is sensed and the sensor gets activated the cleaning process should start for which energy should be transmitted and there is also material interaction since the shoe that is sensed in the subsystem1 should be transferred to subsystem2 for cleaning process.
 
 
 
 
 
-##Sub system 2
+### Sub system 2
 
 |                     |Subsystem 2|          |            |
 |---------------------|-----------|----------|------------|
@@ -36,9 +36,9 @@ There is a energy interaction between subsystem 1 and 2 because after the shoe i
 |Data Interaction     |           |           |           |
 |Spatial Interaction  |           |           |           |
 
-Explanation:
+**Explanation:**
 
-##Subsystem 3
+### Subsystem 3
 
 |                     |Subsystem 3|           |           |
 |---------------------|-----------|---------- |-----------|
@@ -48,7 +48,7 @@ Explanation:
 |Data Interaction     |           |           |           |
 |Spatial Interaction  |           |           |           |
 
-Explanation:
+**Explanation:**
 
 
 ##Subsystem 4
@@ -62,5 +62,5 @@ Explanation:
 |Spatial Interaction  |           |           |            |
 
 
-Explanation:
+**Explanation:**
 
