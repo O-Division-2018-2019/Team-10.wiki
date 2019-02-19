@@ -48,7 +48,9 @@
 |2.    |                  |Dispense the shoe |
 |3.    |Collect the shoe  |                  |
 ## Functional tree
-![screenshot 8](https://user-images.githubusercontent.com/47131221/52957985-107b6780-33b9-11e9-9cf1-d0cb5e85043c.png)
+
+![screenshot 11](https://user-images.githubusercontent.com/47131221/53000584-c04ee480-344e-11e9-9360-12f1a9b9862f.png)
+
 
  ## Glass box representation
 ![glass box 2](https://user-images.githubusercontent.com/47131221/52997826-a067f280-3447-11e9-9433-100ec8c5a741.png)
@@ -56,10 +58,12 @@
 ## Morphological Chart
 |Function  |Mean1  |Mean2  |Mean3  |Mean4  |
 |----------|-------|-------|-------|-------|
-|1.Sense the shoe| Infrared sensors|Capacitive proximity sensors |Photoelectric sensors| Ultrasonic sensors|
-|2. Clean the dirt|Shoe wiper    |Vacuum pump   |Shoe bristle brush|Duster |
-|3. Polishing shoes |Rotating Horse hair brush|Fixed Brush to Bobot arm|Brush attached to rack and penion|Brush with Wiper Mechanism|
-|4.Notifications|Burglar alarm|Led light|LCD display|Buzzer| 
+|Sense the shoe| Infrared sensors|Capacitive proximity sensors |Photoelectric sensors| Ultrasonic sensors|
+|load the polish|
+| Clean the dirt|Shoe wiper    |Vacuum pump   |Shoe bristle brush|Duster |
+
+| Spread the shoe polish over the shoe |Rotating Horse hair brush|Fixed Brush to Bobot arm|Brush attached to rack and penion|Brush with Wiper Mechanism|
+|Notifications|Burglar alarm|Led light|LCD display|Buzzer| 
    ## Four conceptual models
 Concept 1
 ![img_20190219_081446](https://user-images.githubusercontent.com/47131221/52986799-da70ce80-341e-11e9-9f59-7c8f355ca2a1.JPG)       
