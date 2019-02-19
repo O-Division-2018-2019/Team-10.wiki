@@ -29,9 +29,8 @@
 |      |shoe cleaning    |                |
 |------|-----------------|----------------|
 |steps |User action      |System behavior  |
-|1.    |                 |detect the dirt  |
-|2.    |                 | clean the dirt |
-|3.    |                 | dispense the dirt|
+|1.    |                 | clean the dirt |
+|2.    |                 | dispense the dirt|
 
 |      |Polishing the shoe|                |
 |------|------------------|----------------|
