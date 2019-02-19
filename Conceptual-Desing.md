@@ -51,7 +51,8 @@
 ![screenshot 8](https://user-images.githubusercontent.com/47131221/52957985-107b6780-33b9-11e9-9cf1-d0cb5e85043c.png)
 
  ## Glass box representation
-![img-20190218-wa0006](https://user-images.githubusercontent.com/47131221/52958588-643a8080-33ba-11e9-81d0-0b5874fbb4fa.jpg)  
+![glass box 2](https://user-images.githubusercontent.com/47131221/52997826-a067f280-3447-11e9-9433-100ec8c5a741.png)
+  
 ## Morphological Chart
 |Function  |Mean1  |Mean2  |Mean3  |Mean4  |
 |----------|-------|-------|-------|-------|
@@ -62,15 +63,12 @@
    ## Four conceptual models
 Concept 1
 ![img_20190219_081446](https://user-images.githubusercontent.com/47131221/52986799-da70ce80-341e-11e9-9f59-7c8f355ca2a1.JPG)       
-
-Concept 2
-![img_20190219_082405](https://user-images.githubusercontent.com/47131221/52987160-122c4600-3420-11e9-84ee-3db57ed02476.JPG)
      
-Concept 3
+Concept 2
 ![img_20190219_084021](https://user-images.githubusercontent.com/47131221/52987683-2bce8d00-3422-11e9-8aff-68a108ab73db.JPG)
 
-Concept 4
+Concept 3
 ![img_20190219_084444](https://user-images.githubusercontent.com/47131221/52987825-ccbd4800-3422-11e9-95f1-aa68938c2fc6.JPG)
 
-Concept 5
+Concept 4
 ![img-20190219-wa0010](https://user-images.githubusercontent.com/47131221/52991862-81139a00-3434-11e9-8f55-ff9f252c122a.jpg)
