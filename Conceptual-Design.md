@@ -61,8 +61,7 @@
 |Sense the shoe| Infrared sensors|Capacitive proximity sensors |Photoelectric sensors| Ultrasonic sensors|
 |load the polish|
 | Clean the dirt|Shoe wiper    |Vacuum pump   |Shoe bristle brush|Duster |
-
-| Spread the shoe polish over the shoe |Rotating Horse hair brush|Fixed Brush to Bobot arm|Brush attached to rack and penion|Brush with Wiper Mechanism|
+| Spread the polish over the shoe |Rotating Horse hair brush|Fixed Brush to Robot arm|Brush attached to rack and penion|Brush with Wiper Mechanism|
 |Notifications|Burglar alarm|Led light|LCD display|Buzzer| 
    ## Four conceptual models
 Concept 1
