@@ -57,7 +57,7 @@
 |----------|-------|-------|-------|-------|
 |1.Sense the shoe| Infrared sensors|Capacitive proximity sensors |Photoelectric sensors| Ultrasonic sensors|
 |2. Clean the dirt|Shoe wiper    |Vacuum pump   |Shoe bristle brush|Duster |
-|3. Polishing shoes |Horse hair brush|Suede and nubuck|Combined(hard and soft)|Nylon brushes|
+|3. Polishing shoes |Rotating Horse hair brush|Fixed Brush to Bobot arm|Brush attached to rack and penion|Brush with Wiper Mechanism|
 |4.Notifications|Burglar alarm|Led light|LCD display|Buzzer| 
    ## Four conceptual models
 Concept 1
