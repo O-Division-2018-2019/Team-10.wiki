@@ -59,11 +59,14 @@
 |Function  |Mean1  |Mean2  |Mean3  |Mean4  |
 |----------|-------|-------|-------|-------|
 |Sense the shoe| Infrared sensors|Capacitive proximity sensors |Photoelectric sensors| Ultrasonic sensors|
-|load the polish|
+|Spread polish over shoe|Spray|Dedicated brushes|Arm mechanism|Robot arm collection|
 | Clean the dirt|Shoe wiper    |Vacuum pump   |Shoe bristle brush|Duster |
-| Spread the polish over the shoe |Rotating Horse hair brush|Fixed Brush to Robot arm|Brush attached to rack and penion|Brush with Wiper Mechanism|
-|Notifications|Burglar alarm|Led light|LCD display|Buzzer| 
-   ## Four conceptual models
+| Brush Movement |Rotating Horse hair brush|Fixed Brush to Robot arm|Brush attached to rack and penion|Brush with Wiper Mechanism|
+|Notifications|Burglar alarm|Led light|LCD display|Buzzer|
+|Polish shoe|Rollers|Brush at end of robot arm|Brush with rack and penion mechanism|Rotating circular brushes| 
+|Despense Shoe|Robot Arm pick and place|Lift mechanism|Manual pick and place|Convier belt|
+   
+## Four conceptual models
 Concept 1
 ![img_20190219_081446](https://user-images.githubusercontent.com/47131221/52986799-da70ce80-341e-11e9-9f59-7c8f355ca2a1.JPG)       
      
