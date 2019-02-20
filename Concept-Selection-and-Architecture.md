@@ -15,9 +15,9 @@
 |---------------------|-----------|----------|------------|
 |                     |Subsystem 2|Subsystem 3|Subsystem 4|
 |Energy Interaction   |    yes    |   no      |     no      |
-|Material Interaction |    yes    |   yes      |           |
-|Data Interaction     |     no    |   no       |           |
-|Spatial Interaction  |     no    |    yes      |           |
+|Material Interaction |    yes    |   yes      |    no      |
+|Data Interaction     |     no    |   no       |     no     |
+|Spatial Interaction  |     no    |    yes      |    no       |
 
 **Explanation:**
 There is a energy interaction between subsystem 1 and 2 because after the shoe is sensed and the sensor gets activated the cleaning process should start for which energy should be transmitted and there is also material interaction since the shoe that is sensed in the subsystem 1 should be transferred to subsystem 2 for cleaning process.There is a material interaction between subsystem 1 and 3 because Shoe polish(liquid) that is filled by the user after getting the notification should be loaded to the brush for polishing process and  there is a spatial interaction between subsystem 1 and 3 because the shoe polish(liquid) must be transferred  for polishing process by so means like pipe etc. 
@@ -31,12 +31,13 @@ There is a energy interaction between subsystem 1 and 2 because after the shoe i
 |                     |Subsystem 2|          |            |
 |---------------------|-----------|----------|------------|
 |                     |Subsystem 1|Subsystem 3|Subsystem 4|
-|Energy Interaction   |           |           |           |
-|Material Interaction |           |           |           |
-|Data Interaction     |           |           |           |
-|Spatial Interaction  |           |           |           |
+|Energy Interaction   |  yes        |    yes    |           |
+|Material Interaction |   yes       |           |           |
+|Data Interaction     |   no        |           |           |
+|Spatial Interaction  |   no        |           |           |
 
 **Explanation:**
+
 
 ### Subsystem 3
 
