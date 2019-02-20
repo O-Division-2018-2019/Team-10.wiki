@@ -32,11 +32,12 @@ There is a energy interaction between subsystem 1 and 2 because after the shoe i
 |---------------------|-----------|----------|------------|
 |                     |Subsystem 1|Subsystem 3|Subsystem 4|
 |Energy Interaction   |  yes        |    yes    |           |
-|Material Interaction |   yes       |           |           |
-|Data Interaction     |   no        |           |           |
-|Spatial Interaction  |   no        |           |           |
+|Material Interaction |   yes       |    yes       |           |
+|Data Interaction     |   no        |    no       |           |
+|Spatial Interaction  |   no        |    no       |           |
 
 **Explanation:**
+There is a energy interaction between subsystem 2 and 3 because after the cleaning process of the shoe is completed polishing process should start for which energy(electrical) should be transmitted.there is a material interaction between subsystem 2 and 3 because after the cleaning of the shoe, the shoe should be transferred for polishing process from subsystem 2 to 3 .
 
 
 ### Subsystem 3
