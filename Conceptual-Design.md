@@ -68,10 +68,13 @@ Concept 1
 ![img_20190219_081446](https://user-images.githubusercontent.com/47131221/52986799-da70ce80-341e-11e9-9f59-7c8f355ca2a1.JPG)       
      
 Concept 2
-![img_20190219_084021](https://user-images.githubusercontent.com/47131221/52987683-2bce8d00-3422-11e9-8aff-68a108ab73db.JPG)
+![img-20190219-wa0010](https://user-images.githubusercontent.com/47131221/52991862-81139a00-3434-11e9-8f55-ff9f252c122a.jpg)
 
 Concept 3
-![img_20190219_084444](https://user-images.githubusercontent.com/47131221/52987825-ccbd4800-3422-11e9-95f1-aa68938c2fc6.JPG)
+![img_20190219_084021](https://user-images.githubusercontent.com/47131221/52987683-2bce8d00-3422-11e9-8aff-68a108ab73db.JPG)
 
 Concept 4
-![img-20190219-wa0010](https://user-images.githubusercontent.com/47131221/52991862-81139a00-3434-11e9-8f55-ff9f252c122a.jpg)
+![img_20190219_084444](https://user-images.githubusercontent.com/47131221/52987825-ccbd4800-3422-11e9-95f1-aa68938c2fc6.JPG)
+
+
+
