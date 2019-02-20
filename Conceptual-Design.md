@@ -65,6 +65,7 @@
 |Notifications|Burglar alarm|Led light|LCD display|Buzzer|
 |Polish shoe|Rollers|Brush at end of robot arm|Brush with rack and penion mechanism|Rotating circular brushes| 
 |Despense Shoe|Robot Arm pick and place|Lift mechanism|Manual pick and place|Convier belt|
+|Display the time|LCD display|LED display|LED bulb display|LED board display|
    
 ## Four conceptual models
 Concept 1
