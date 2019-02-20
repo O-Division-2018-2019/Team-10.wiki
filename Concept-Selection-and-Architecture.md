@@ -11,13 +11,13 @@
 
 
 ### Subsystem 1
-|                     |Subsystem 1|          |            |
+|                     |Subsystem 1|           |            |
 |---------------------|-----------|----------|------------|
 |                     |Subsystem 2|Subsystem 3|Subsystem 4|
-|Energy Interaction   |    yes    |           |           |
-|Material Interaction |    yes    |           |           |
-|Data Interaction     |     no    |           |           |
-|Spatial Interaction  |     no    |           |           |
+|Energy Interaction   |    yes    |   no      |           |
+|Material Interaction |    yes    |  no       |           |
+|Data Interaction     |     no    |   no       |           |
+|Spatial Interaction  |     no    |    no      |           |
 
 **Explanation:**
 There is a energy interaction between subsystem 1 and 2 because after the shoe is sensed and the sensor gets activated the cleaning process should start for which energy should be transmitted and there is also material interaction since the shoe that is sensed in the subsystem1 should be transferred to subsystem2 for cleaning process.
