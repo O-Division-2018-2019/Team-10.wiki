@@ -1,13 +1,13 @@
 ### The identified and prioritised objectives,
-**1.material waste and damage**
+**1.Reduce material waste and damage**
 
-**2.**
+**2.Improve quality of polish**
 
-**3.Material wastage and damage**
+**3. improve shinning**
 
-**4.Time**
+**4.Affordable**
 
-**5.Cost**
+**5. Reduce time operation**
 
 ### Weightages for the objectives
 |Objectives|Weightage|
