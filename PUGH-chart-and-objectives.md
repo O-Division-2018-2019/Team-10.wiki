@@ -3,11 +3,11 @@
 
 **2.Improve quality of polish**
 
-**3. improve shinning**
+**3.Improve shinning**
 
 **4.Affordable**
 
-**5. Reduce time operation**
+**5.Reduce time operation**
 
 ### Weightages for the objectives
 |Objectives|Weightage|
