@@ -1,7 +1,7 @@
 ### The identified and prioritised objectives,
-**1.Precision**
+**1.material waste and damage**
 
-**2.Affordable**
+**2.**
 
 **3.Material wastage and damage**
 
