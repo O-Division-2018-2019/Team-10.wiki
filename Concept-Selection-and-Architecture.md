@@ -30,7 +30,7 @@ There is a energy interaction between subsystem 1 and 2 because after the shoe i
 
 |                     |Subsystem 2|          |            |
 |---------------------|-----------|----------|------------|
-|                     |Subsystem 1|SUbsystem 3|Subsystem 4|
+|                     |Subsystem 1|Subsystem 3|Subsystem 4|
 |Energy Interaction   |           |           |           |
 |Material Interaction |           |           |           |
 |Data Interaction     |           |           |           |
@@ -42,7 +42,7 @@ There is a energy interaction between subsystem 1 and 2 because after the shoe i
 
 |                     |Subsystem 3|           |           |
 |---------------------|-----------|---------- |-----------|
-|                     |Subsystem 1|SUbsystem 2|Subsystem 4|
+|                     |Subsystem 1|Subsystem 2|Subsystem 4|
 |Energy Interaction   |           |           |           |
 |Material Interaction |           |           |           |
 |Data Interaction     |           |           |           |
@@ -55,7 +55,7 @@ There is a energy interaction between subsystem 1 and 2 because after the shoe i
 
 |                     |Subsystem 4|           |            |
 |---------------------|-----------|---------- |------------|
-|                     |Subsystem 1|SUbsystem 2|Subsystem 3 |
+|                     |Subsystem 1|Subsystem 2|Subsystem 3 |
 |Energy Interaction   |           |           |            |
 |Material Interaction |           |           |            |
 |Data Interaction     |           |           |            |
