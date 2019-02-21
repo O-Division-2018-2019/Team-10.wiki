@@ -43,11 +43,11 @@
 ||Improve quality of polishing|-|The quality is not expected as the back portion of the shoe dosent get enough attention|
 ||Reduce the time of operation|-|The machine performs cleaning and polishing with 2 different sets of components so consuming more time|
 ||To improve shinning of the shoe|-|The sole is not cleaned properly|
-|2|Machine must be affordable|-||
-||Reduce the material waste and damage due to hard polish.|--||
-||Improve quality of polishing|-||
-||Reduce the time of operation|-||
-||To improve shinning of the shoe|-||
+|2|Machine must be affordable|-|This machine is costs more as rack and penion mechanisms require larger base |
+||Reduce the material waste and damage due to hard polish.|-|Material wastage is more due to hard and high speed rotating brush|
+||Improve quality of polishing|-|The quality is not that appreciable compared to the datum|
+||Reduce the time of operation|-|The rotating base consumes more time|
+||To improve shinning of the shoe|-|The upper portion of the shoe is cleaned partially|
 |3|Machine must be affordable|-||
 ||Reduce the material waste and damage due to hard polish.|--||
 ||Improve quality of polishing|-||
