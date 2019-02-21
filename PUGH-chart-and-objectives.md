@@ -23,8 +23,8 @@
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Machine must be affordable|9|-|-|D|+|
-|Reduce the material waste and damage due to hard polish..|8|--|-|D|+|
+|Machine must be affordable|9|-|+|D|+|
+|Reduce the material waste and damage due to hard polish.|8|--|++|D|+|
 |Improve quality of polishing|7|-|+|D|-|
 | Reduce the time of operation|5|-|-|D|-|
 |To improve shinning of the shoe|4|-|+|D|-|
@@ -48,11 +48,11 @@
 ||Improve quality of polishing|-|The quality is not that appreciable compared to the datum|
 ||Reduce the time of operation|-|The rotating base consumes more time|
 ||To improve shinning of the shoe|-|The upper portion of the shoe is cleaned partially|
-|3|Machine must be affordable|-|D|
-||Reduce the material waste and damage due to hard polish.|--|D|
-||Improve quality of polishing|-|D|
-||Reduce the time of operation|-|D|
-||To improve shinning of the shoe|-|D|
+|3|Machine must be affordable||D|
+||Reduce the material waste and damage due to hard polish.||D|
+||Improve quality of polishing||D|
+||Reduce the time of operation||D|
+||To improve shinning of the shoe||D|
 |4|Machine must be affordable|+|This machine is cheap ,thanks to its lesser number of components|
 ||Reduce the material waste and damage due to hard polish.|+|There is very less wastage of polish as well as less shoe material damage|
 ||Improve quality of polishing|-|The process is human based so we may not position the shoe properly|
