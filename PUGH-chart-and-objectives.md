@@ -54,7 +54,7 @@
 ||Reduce the time of operation|-|D|
 ||To improve shinning of the shoe|-|D|
 |4|Machine must be affordable|+|This machine is cheap ,thanks to its lesser number of components|
-||Reduce the material waste and damage due to hard polish.|++|There is very less wastage of polish as well as less shoe material damage|
+||Reduce the material waste and damage due to hard polish.|+|There is very less wastage of polish as well as less shoe material damage|
 ||Improve quality of polishing|-|The process is human based so we may not position the shoe properly|
 ||Reduce the time of operation|-|We must position each and every portion of the shoe and some are missed ussually|
 ||To improve shinning of the shoe|-|The backside of the shoe isnt polished and and sole is cleaned partially|
