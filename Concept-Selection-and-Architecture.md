@@ -66,4 +66,5 @@ There is a energy interaction between subsystem 3 and 4 because after the shoe i
 
 
 **Explanation:**
+There is a energy interaction between subsystem 3 and 4 because after the shoe is polished the notifier should notify the user that polishing process is completed so energy is transferred to switch on the notifier. there is a material interaction between between subsystem 3 and 4 because the shoe that is polished should be dispensed.there is a data interaction between subsystem 3 and 4 as the information that polishing process is completed should be transferred from 3 to 4.
 
