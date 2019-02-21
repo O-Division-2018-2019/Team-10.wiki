@@ -39,10 +39,10 @@
 |Design Idea No.| Objective | Score|Justification|
 |---------------|-----------|------|-------------|
 |1|Machine must be affordable|-|This one costs a bit higher as it has more number of components|
-||Reduce the material waste and damage due to hard polish|--||
-||Improve quality of polishing|-||
-||Reduce the time of operation|-||
-||To improve shinning of the shoe|-||
+||Reduce the material waste and damage due to hard polish|--|More brushes and dedicated polish brushes consume more polish|
+||Improve quality of polishing|-|The quality is not expected as the back portion of the shoe dosent get enough attention|
+||Reduce the time of operation|-|The machine performs cleaning and polishing with 2 different sets of components so consuming more time|
+||To improve shinning of the shoe|-|The sole is not cleaned properly|
 |2|Machine must be affordable|-||
 ||Reduce the material waste and damage due to hard polish.|--||
 ||Improve quality of polishing|-||
