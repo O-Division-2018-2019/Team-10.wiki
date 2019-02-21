@@ -44,17 +44,17 @@
 ||Reduce the time of operation|-||
 ||To improve shinning of the shoe|-||
 |2|Machine must be affordable|-||
-||Machine must be affordable|--||
+||Reduce the material waste and damage due to hard polish.|--||
 ||Improve quality of polishing|-||
 ||Reduce the time of operation|-||
 ||To improve shinning of the shoe|-||
 |3|Machine must be affordable|-||
-||Machine must be affordable|--||
+||Reduce the material waste and damage due to hard polish.|--||
 ||Improve quality of polishing|-||
 ||Reduce the time of operation|-||
 ||To improve shinning of the shoe|-||
 |4|Machine must be affordable|-||
-||Machine must be affordable|--||
+||Reduce the material waste and damage due to hard polish.|--||
 ||Improve quality of polishing|-||
 ||Reduce the time of operation|-||
 ||To improve shinning of the shoe|-||
