@@ -59,10 +59,10 @@ There is a energy interaction between subsystem 3 and 4 because after the shoe i
 |                     |Subsystem 4|           |            |
 |---------------------|-----------|---------- |------------|
 |                     |Subsystem 1|Subsystem 2|Subsystem 3 |
-|Energy Interaction   |   no        |           |            |
-|Material Interaction |    no       |           |            |
-|Data Interaction     |    no       |           |            |
-|Spatial Interaction  |    no       |           |            |
+|Energy Interaction   |   no        |   no        |  yes          |
+|Material Interaction |    no       |   no        |   yes         |
+|Data Interaction     |    no       |   no        |   yes         |
+|Spatial Interaction  |    no       |    no       |    no        |
 
 
 **Explanation:**
