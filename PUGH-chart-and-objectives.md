@@ -23,12 +23,12 @@
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Machine must be affordable|9|+|+|D|-|
+|Machine must be affordable|9|-|-|D|+|
 |Reduce the material waste and damage due to hard polish.|8|--|-|D|+|
 |Improve quality of polishing|7|-|+|D|-|
 | Reduce the time of operation|5|-|-|D|-|
-|To improve shinning of the shoe|4|-|-|D|+|
-|**TOTAL**||-5|-1|0|-1|
+|To improve shinning of the shoe|4|-|+|D|-|
+|**TOTAL**||-6|-1|0|-1|
 
 
 **The Best concept Selected is DESIGN IDEA 3**
@@ -38,7 +38,7 @@
 
 |Design Idea No.| Objective | Score|Justification|
 |---------------|-----------|------|-------------|
-|1|Precision|+|This has a better precision as it has separate components for brushing and polishing|
+|1|Precision|-|This has a lesser number of |
 ||Affordable|--|This costs higher and is complicated to use and get it serviced|
 ||Material wastage and damage|-|This uses more polish mix|
 ||Time|-|This is more time consuming as it has many components|
