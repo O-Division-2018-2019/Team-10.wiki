@@ -14,7 +14,7 @@
 |                     |Subsystem 1|           |            |
 |---------------------|-----------|----------|------------|
 |                     |Subsystem 2|Subsystem 3|Subsystem 4|
-|Energy Interaction   |    yes    |   no      |     no      |
+|Energy Interaction   |    Yes    |   no      |     no      |
 |Material Interaction |    yes    |   yes      |    no      |
 |Data Interaction     |     no    |   no       |     no     |
 |Spatial Interaction  |     no    |    yes      |    no       |
