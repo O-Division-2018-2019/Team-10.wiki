@@ -33,7 +33,7 @@
 |**TOTAL**||**-6**|**4**|**0**|**-1**|
 
 
-**The Best concept Selected is DESIGN IDEA 3**
+**The Best concept Selected is DESIGN IDEA 2**
 
 
 ### Justifications:
