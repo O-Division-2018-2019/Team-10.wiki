@@ -28,7 +28,9 @@
 |Improve quality of polishing|7|-|+|D|-|
 | Reduce the time of operation|5|-|-|D|-|
 |To improve shinning of the shoe|4|-|+|D|-|
-|**TOTAL**||-6|-1|0|-1|
+|Positives||0|5||2|
+|Negatives||6|1||3|
+|**TOTAL**||-6|4|0|-1|
 
 
 **The Best concept Selected is DESIGN IDEA 3**
