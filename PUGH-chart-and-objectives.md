@@ -23,11 +23,11 @@
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Precision|9|+|+|D|-|
-|Affordable|8|--|-|D|+|
-|Meterial Wastage and damage|7|-|+|D|-|
-|Time|5|-|-|D|-|
-|Cost|4|-|-|D|+|
+|Machine must be affordable|9|+|+|D|-|
+|Reduce the material waste and damage due to hard polish.|8|--|-|D|+|
+|Improve quality of polishing|7|-|+|D|-|
+| Reduce the time of operation|5|-|-|D|-|
+|To improve shinning of the shoe|4|-|-|D|+|
 |**TOTAL**||-5|-1|0|-1|
 
 
