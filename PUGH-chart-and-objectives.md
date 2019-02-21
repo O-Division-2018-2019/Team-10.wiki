@@ -1,22 +1,23 @@
 ### The identified and prioritised objectives,
-**1.Reduce material waste and damage**
 
-**2.Improve quality of polish**
+**a. Machine must be affordable.**
 
-**3.Improve shinning**
+**b. Reduce the material waste and damage due to hard polish.**
 
-**4.Affordable**
+**c. Improve the quality of polishing the shoe.**
 
-**5.Reduce time operation**
+**d. Reduce the time of operation.**
+
+**e. To improve shinning of the shoe.**
 
 ### Weightages for the objectives
 |Objectives|Weightage|
 |----------|---------|
-|Precision|9|
-|Affordable|8|
-|Meterial Wastage and damage|7|
-|Time|5|
-|Cost|4|
+|Machine must be affordable|9|
+|Reduce the material waste and damage due to hard polish.|8|
+|Improve the quality of polishing the shoe.|7|
+| Reduce the time of operation|5|
+|To improve shinning of the shoe|4|
 
 ### PUGH Chart
 
