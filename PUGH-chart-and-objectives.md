@@ -48,11 +48,11 @@
 ||Improve quality of polishing|-|The quality is not that appreciable compared to the datum|
 ||Reduce the time of operation|-|The rotating base consumes more time|
 ||To improve shinning of the shoe|-|The upper portion of the shoe is cleaned partially|
-|3|Machine must be affordable|-||
-||Reduce the material waste and damage due to hard polish.|--||
-||Improve quality of polishing|-||
-||Reduce the time of operation|-||
-||To improve shinning of the shoe|-||
+|3|Machine must be affordable|-|D|
+||Reduce the material waste and damage due to hard polish.|--|D|
+||Improve quality of polishing|-|D|
+||Reduce the time of operation|-|D|
+||To improve shinning of the shoe|-|D|
 |4|Machine must be affordable|-||
 ||Reduce the material waste and damage due to hard polish.|--||
 ||Improve quality of polishing|-||
