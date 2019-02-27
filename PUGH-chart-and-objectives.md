@@ -1,5 +1,6 @@
 ### The identified and prioritised objectives,
 
+
 **a. Machine must be affordable.**
 
 **b. Reduce the material waste and damage due to hard polish.**
