@@ -74,6 +74,9 @@
 ![](https://user-images.githubusercontent.com/47130751/54081350-b4f22900-4329-11e9-9013-9605175240a4.jpg)
 
 
-### Fully Assembled 3D Model
+### Fully Assembled 3D Model:
+
+
+![](https://user-images.githubusercontent.com/47130751/54086132-5d28e180-436c-11e9-8eba-47d3d8c08424.PNG)
 
 
