@@ -72,3 +72,8 @@
 |15. |Housing| Acrylic Sheet                  |  (60 x 60)cm       |   l  |Laser cutting        |
 ## Flow Chart
 ![](https://user-images.githubusercontent.com/47130751/54081350-b4f22900-4329-11e9-9013-9605175240a4.jpg)
+
+
+### Fully Assembled 3D Model
+
+
