@@ -7,6 +7,10 @@
 ![1](https://user-images.githubusercontent.com/47130691/54098195-7a47c980-43d9-11e9-93a8-d1202874865f.PNG)
 ![](https://user-images.githubusercontent.com/47130751/54084669-9572f480-4359-11e9-988a-0828acfb3d16.jpg)
 
+### Fully Assembled 3D Model:
+
+![2](https://user-images.githubusercontent.com/47130691/54098242-c4c94600-43d9-11e9-9bcd-bb84d211431d.PNG)
+
 ## Bill of Materials(BOM) of Subsystems
 
 ### 1.User Input
@@ -73,16 +77,14 @@
 
 ###  Flow Chart
 ### USER INPUT
-
+![usER INPUT](https://user-images.githubusercontent.com/47130691/54100820-70789300-43e6-11e9-8593-ccbff6eb85e2.png)
 ### SHOE CLEANING
+![Cleaningflow](https://user-images.githubusercontent.com/47130691/54100822-71112980-43e6-11e9-80fa-9fb0ae448a0e.png)
+
 
 ### COMPLETE FLOWCHART
 ![](https://user-images.githubusercontent.com/47130751/54081350-b4f22900-4329-11e9-9013-9605175240a4.jpg)
 
-
-### Fully Assembled 3D Model:
-
-![2](https://user-images.githubusercontent.com/47130691/54098242-c4c94600-43d9-11e9-9bcd-bb84d211431d.PNG)
 
 
 
