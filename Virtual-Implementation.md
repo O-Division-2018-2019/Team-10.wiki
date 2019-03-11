@@ -50,7 +50,8 @@
 ### 2.Shoe Detection
 ![](https://user-images.githubusercontent.com/47130751/54081318-0b129c80-4329-11e9-8740-2a3c9e47d5ac.jpg)
 ### 3.Cleaning
-![](https://user-images.githubusercontent.com/47130751/54081333-5fb61780-4329-11e9-9f86-0cb8f3136405.jpg)
+![cleaing](https://user-images.githubusercontent.com/47130691/54102167-4c6c8000-43ed-11e9-9aab-9e939256b2e9.PNG)
+
 ### 4.Notification
 ![](https://user-images.githubusercontent.com/47130751/54081300-ae16e680-4328-11e9-8730-83ed469949d0.jpg)
 ### Complete Circuit Diagram
