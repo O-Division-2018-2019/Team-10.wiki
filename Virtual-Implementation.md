@@ -2,14 +2,15 @@
 ### 1.User Input
 ![](https://user-images.githubusercontent.com/47130751/54084604-d4547a80-4358-11e9-9cb0-792d6eb10281.jpg)
 ### 2.Shoe Detection
-![](https://user-images.githubusercontent.com/47130751/54084637-33b28a80-4359-11e9-8a88-e823ec3aaa88.jpg)
+![dffdv](https://user-images.githubusercontent.com/47130691/54185310-ae50e680-44ce-11e9-9279-53f5e8a84409.PNG)
+
 ### 3.Cleaning
 ![1](https://user-images.githubusercontent.com/47130691/54098195-7a47c980-43d9-11e9-93a8-d1202874865f.PNG)
 ![](https://user-images.githubusercontent.com/47130751/54084669-9572f480-4359-11e9-988a-0828acfb3d16.jpg)
 
 ### Fully Assembled 3D Model:
+![erht](https://user-images.githubusercontent.com/47130691/54185308-ad1fb980-44ce-11e9-8ecb-06a2b74c613f.PNG)
 
-![2](https://user-images.githubusercontent.com/47130691/54098242-c4c94600-43d9-11e9-9bcd-bb84d211431d.PNG)
 
 ## Bill of Materials(BOM) of Subsystems
 
