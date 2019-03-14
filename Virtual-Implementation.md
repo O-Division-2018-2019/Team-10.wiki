@@ -34,8 +34,8 @@
 | 3. |DC geared Motor  |                | 12V,500 rpm      |  1 |          |      
 |4. | Shoe Brush |    Soft bristles            |             |  1        |
 |5. | Micro Servo Motor |                  | 9g, 180 Degree        |  1 |       |
-|6. | Rack       |     Aluminium               |  -       |  2 |        |
-|7. |  Penion       |   Aluminium              |   -      |  6 |         |
+|6. | Rack       |      Plastic Fiber               |  -       |  2 |        |
+|7. |  Penion       |    Plastic Fiber            |   -      |  6 |         |
 |8. |  Dummy Shaft |                   |        |   4 |        |
 |9. |Housing| Acrylic Sheet                  |  (60 x 60)cm       |   l  |Laser cutting        |
 
@@ -51,7 +51,7 @@
 ### 2.Shoe Detection
 ![](https://user-images.githubusercontent.com/47130751/54081318-0b129c80-4329-11e9-8740-2a3c9e47d5ac.jpg)
 ### 3.Cleaning
-![cleaing](https://user-images.githubusercontent.com/47130691/54102167-4c6c8000-43ed-11e9-9aab-9e939256b2e9.PNG)
+![xcsdfrgdtdfyubkiuo](https://user-images.githubusercontent.com/47130691/54328189-f852dd00-4632-11e9-9d6a-6d367b821ffa.PNG)
 
 ### 4.Notification
 ![](https://user-images.githubusercontent.com/47130751/54081300-ae16e680-4328-11e9-8730-83ed469949d0.jpg)
@@ -75,8 +75,8 @@
 | 9. |DC geared Motor  |                | 12V,500 rpm      |  1 |          |      
 |10. | Shoe Brush |    Soft bristles            |             |  1        |
 |11. | Micro Servo Motor |                  | 9g, 180        |  2 |       |
-|12. | Rack       |     Aluminium               |  -       |  2 |        |
-|13. |  Penion       |   Aluminium              |   -      |  6 |         |
+|12. | Rack       |     Plastic Fiber               |  -       |  2 |        |
+|13. |  Penion       |    Plastic Fiber              |   -      |  6 |         |
 |14. |  Dummy Shaft |                   |        |   4 |        |
 |15. |Housing| Acrylic Sheet                  |  (60 x 60)cm       |   l  |Laser cutting        |
 
