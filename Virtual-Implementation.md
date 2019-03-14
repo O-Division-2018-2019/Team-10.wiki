@@ -74,7 +74,7 @@
 |8.  |DC geared Motor |                          | 12V, 30 rpm        | 3 |        |
 | 9. |DC geared Motor  |                | 12V,500 rpm      |  1 |          |      
 |10. | Shoe Brush |    Soft bristles            |             |  1        |
-|11. | Micro Servo Motor |                  | 9g, 180        |  1 |       |
+|11. | Micro Servo Motor |                  | 9g, 180        |  2 |       |
 |12. | Rack       |     Aluminium               |  -       |  2 |        |
 |13. |  Penion       |   Aluminium              |   -      |  6 |         |
 |14. |  Dummy Shaft |                   |        |   4 |        |
