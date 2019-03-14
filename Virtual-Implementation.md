@@ -15,17 +15,18 @@
 
 ## Bill of Materials(BOM) of Subsystems
 
-### 1.User Input
+### 1.Shoe Detection
+| Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
+|--------|-----------|-------------------------------------|-------------|----------|-------------|
+|1.| IR sensor |  Carbon ceramic composite material        |            | 1|            |
+
+### 2.User Input
 | Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
 |--------|-----------|-------------------------------------|-------------|----------|-------------|
 | 1. |Micro controller|   Arduino Mega  |   AT2560  |    1 | - |
 |2.| Numeric Keypad | - |  | 1 | -|
 |3.| Jumper Wire |        | | 50 |  |
 
-### 2.Shoe Detection
-| Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
-|--------|-----------|-------------------------------------|-------------|----------|-------------|
-|1.| IR sensor |  Carbon ceramic composite material        |            | 1|            |
 
 ### 3.Cleaning & Polishing
 | Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
@@ -47,10 +48,11 @@
 |2.|LED light|         |           | 5 |            |
 
 ## Electronic Circuit Diagram of Subsystems
-### 1.User Input
-![](https://user-images.githubusercontent.com/47130751/54081288-4e204000-4328-11e9-910d-2ca898fa5faf.jpg)
-### 2.Shoe Detection
+
+### 1.Shoe Detection
 ![](https://user-images.githubusercontent.com/47130751/54081318-0b129c80-4329-11e9-8740-2a3c9e47d5ac.jpg)
+### 2.User Input
+![](https://user-images.githubusercontent.com/47130751/54081288-4e204000-4328-11e9-910d-2ca898fa5faf.jpg)
 ### 3.Cleaning & Polishing
 ![xcsdfrgdtdfyubkiuo](https://user-images.githubusercontent.com/47130691/54328189-f852dd00-4632-11e9-9d6a-6d367b821ffa.PNG)
 ### 4.Notification
