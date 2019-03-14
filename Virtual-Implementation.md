@@ -1,5 +1,5 @@
 ## 3D Models of Subsystems
-### 1.User Input
+### 1.User Input + Notification
 ![](https://user-images.githubusercontent.com/47130751/54084604-d4547a80-4358-11e9-9cb0-792d6eb10281.jpg)
 ### 2.Shoe Detection
 ![dffdv](https://user-images.githubusercontent.com/47130691/54185310-ae50e680-44ce-11e9-9279-53f5e8a84409.PNG)
@@ -81,7 +81,7 @@
 |15. |Housing| Acrylic Sheet                  |  (60 x 60)cm       |   l  |Laser cutting        |
 
 ###  Flow Chart
-### USER INPUT + Detection
+### User Input + Detection
 
 ![usER INPUT](https://user-images.githubusercontent.com/47130691/54100820-70789300-43e6-11e9-8593-ccbff6eb85e2.png)
 ### Cleaning & Polishing + Notification
