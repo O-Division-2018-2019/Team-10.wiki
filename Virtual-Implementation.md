@@ -1,15 +1,16 @@
 ## 3D Models of Subsystems
-### 1.User Input + Notification
+### 1.Shoe Detection
+
+![csaaaaaaa](https://user-images.githubusercontent.com/47130691/54331643-de1ffb80-4640-11e9-8805-bf9e9988d3fa.PNG)
+### 2.User Input + Notification
 ![](https://user-images.githubusercontent.com/47130751/54084604-d4547a80-4358-11e9-9cb0-792d6eb10281.jpg)
-### 2.Shoe Detection
-![dffdv](https://user-images.githubusercontent.com/47130691/54185310-ae50e680-44ce-11e9-9279-53f5e8a84409.PNG)
 
 ### 3.Cleaning & Polishing
 ![1](https://user-images.githubusercontent.com/47130691/54098195-7a47c980-43d9-11e9-93a8-d1202874865f.PNG)
 ![](https://user-images.githubusercontent.com/47130751/54084669-9572f480-4359-11e9-988a-0828acfb3d16.jpg)
 
 ### Fully Assembled 3D Model:
-![erht](https://user-images.githubusercontent.com/47130691/54185308-ad1fb980-44ce-11e9-8ecb-06a2b74c613f.PNG)
+![zasdfgjkhuj](https://user-images.githubusercontent.com/47130691/54331646-deb89200-4640-11e9-8f99-997015a1eaaa.PNG)
 
 
 ## Bill of Materials(BOM) of Subsystems
