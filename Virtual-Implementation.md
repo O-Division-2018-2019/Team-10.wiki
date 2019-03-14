@@ -81,11 +81,12 @@
 |15. |Housing| Acrylic Sheet                  |  (60 x 60)cm       |   l  |Laser cutting        |
 
 ###  Flow Chart
-### USER INPUT
-![usER INPUT](https://user-images.githubusercontent.com/47130691/54100820-70789300-43e6-11e9-8593-ccbff6eb85e2.png)
-### Cleaning & Polishing 
-![Cleaningflow](https://user-images.githubusercontent.com/47130691/54100822-71112980-43e6-11e9-80fa-9fb0ae448a0e.png)
+### USER INPUT + Detection
 
+![usER INPUT](https://user-images.githubusercontent.com/47130691/54100820-70789300-43e6-11e9-8593-ccbff6eb85e2.png)
+### Cleaning & Polishing + Notification
+ 
+![Cleaningflow](https://user-images.githubusercontent.com/47130691/54329463-c001cd80-4637-11e9-8bfb-7c2cdaf65efe.png)
 
 ### COMPLETE FLOWCHART
 ![](https://user-images.githubusercontent.com/47130751/54081350-b4f22900-4329-11e9-9013-9605175240a4.jpg)
