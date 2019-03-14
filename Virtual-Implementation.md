@@ -56,7 +56,7 @@
 ### 4.Notification
 ![](https://user-images.githubusercontent.com/47130751/54081300-ae16e680-4328-11e9-8730-83ed469949d0.jpg)
 ### Complete Circuit Diagram
-![compcir](https://user-images.githubusercontent.com/47130691/54102054-c3554900-43ec-11e9-9c94-868451ff3ae3.PNG)
+![adce](https://user-images.githubusercontent.com/47130691/54327953-21bf3900-4632-11e9-8e96-d54ea56dbe64.PNG)
 
 
 ## Virtual Integration
