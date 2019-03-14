@@ -4,7 +4,7 @@
 ### 2.Shoe Detection
 ![dffdv](https://user-images.githubusercontent.com/47130691/54185310-ae50e680-44ce-11e9-9279-53f5e8a84409.PNG)
 
-### 3.Cleaning
+### 3.Cleaning & Polishing
 ![1](https://user-images.githubusercontent.com/47130691/54098195-7a47c980-43d9-11e9-93a8-d1202874865f.PNG)
 ![](https://user-images.githubusercontent.com/47130751/54084669-9572f480-4359-11e9-988a-0828acfb3d16.jpg)
 
@@ -26,7 +26,7 @@
 |--------|-----------|-------------------------------------|-------------|----------|-------------|
 |1.| IR sensor |  Carbon ceramic composite material        |            | 1|            |
 
-### 3.Cleaning
+### 3.Cleaning & Polishing
 | Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
 |--------|-----------|-------------------------------------|-------------|----------|-------------|
 |1. |Relay Module |           -                  | 5v, 10A         | 4 |      |
@@ -50,7 +50,7 @@
 ![](https://user-images.githubusercontent.com/47130751/54081288-4e204000-4328-11e9-910d-2ca898fa5faf.jpg)
 ### 2.Shoe Detection
 ![](https://user-images.githubusercontent.com/47130751/54081318-0b129c80-4329-11e9-8740-2a3c9e47d5ac.jpg)
-### 3.Cleaning
+### 3.Cleaning & Polishing
 ![xcsdfrgdtdfyubkiuo](https://user-images.githubusercontent.com/47130691/54328189-f852dd00-4632-11e9-9d6a-6d367b821ffa.PNG)
 
 ### 4.Notification
@@ -83,7 +83,7 @@
 ###  Flow Chart
 ### USER INPUT
 ![usER INPUT](https://user-images.githubusercontent.com/47130691/54100820-70789300-43e6-11e9-8593-ccbff6eb85e2.png)
-### SHOE CLEANING
+### Cleaning & Polishing 
 ![Cleaningflow](https://user-images.githubusercontent.com/47130691/54100822-71112980-43e6-11e9-80fa-9fb0ae448a0e.png)
 
 
