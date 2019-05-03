@@ -10,5 +10,6 @@
 |4   |Dummy shaft |                 |       ---          |       ---                 |
 
 ### Interaction aspects details after building
-|                   |                |subsystem 1  |    
+|                   subsystem 1                                     |   
+| 
                     
