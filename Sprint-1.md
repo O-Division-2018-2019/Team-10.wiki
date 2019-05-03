@@ -8,7 +8,10 @@
  |2    |Penion     | Plastic Fibre |    ---             |      ---                  |
  |3    |Shoe Brush | Soft Bristles |       ---           |       ---                |
 |4   |Dummy shaft |                 |       ---          |       ---                 |
-
+|5   |Relay Module |               |                     |                          |
+|6  |DC Geared Motor|              |                     |                          |
+|7  |Micro servo Motor|            |                    |                         |
+|8  |Housing         |Acrylic Sheet   | Laser Cutting |10 minutes           |
 ### Interaction aspects details after building
 |                   subsystem 1                                     |   
 | 
