@@ -7,4 +7,4 @@
  |1    |Rack            | Plastic Fibre|             |                        |
  |2    |Penion     | Plastic Fibre |                 |                        |
  |3    |Shoe Brush | Soft Bristles |                  |                       |
-|4   |Dummy shaft |
+|4   |Dummy shaft |                 |                 |                        |
