@@ -13,13 +13,13 @@
 |7  |Micro servo Motor|            |                    |                         |
 |8  |Housing         |Acrylic Sheet   | Laser Cutting |10 minutes           |
 ### Interaction aspects details after building
-|                   subsystem 1                                     |   
-|          | subsystem 2  |  subsystem 3  |
+    Subsystem 1
+|          | Subsystem 2  |  Subsystem 3  |
 |----------|--------------|---------------|
-|energy interaction|               |                |
-|data interaction  |                |                 |
-|material interaction|              |                  |
-|spatial interaction |                |                  |
+|Energy interaction|               |                |
+|Data interaction  |                |                 |
+|Material interaction|              |                  |
+|Spatial interaction |                |                  |
   
 Explanation:
                     
