@@ -1,7 +1,10 @@
 # Sprint 1
-## Building phase
+
 ## Subsystem name: cleaning and polishing
+## Building Phase
+Here in this phase, we have used two racks and six pinions. one rack and three pinions are used for sliding the brush from one end to another end of the shoe for cleaning and polishing the sides of the shoe, and one more rack and the other three pinions are used to move the brush  forward and backwards here for this rack a 
 ## Fabrication Plan
+
  
 ### Interaction aspects details after building
 
