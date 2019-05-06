@@ -16,10 +16,10 @@
     Subsystem 1
 |          | Subsystem 2  |  Subsystem 3  |
 |----------|--------------|---------------|
-|Energy interaction|               |                |
-|Data interaction  |                |                 |
-|Material interaction|              |                  |
-|Spatial interaction |                |                  |
-  
-Explanation:
+|Energy interaction|       yes        |    yes            |
+|Data interaction  |       no         |    yes             |
+|Material interaction|       yes       |    no              |
+|Spatial interaction |      no          |   no              |
+  subsystem 2 is shoe detection and subsystem 3 is notifier
+Explanation: 
                     
