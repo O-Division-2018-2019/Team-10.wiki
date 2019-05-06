@@ -16,10 +16,10 @@
     Subsystem 1
 |          | Subsystem 2  |  Subsystem 3  |
 |----------|--------------|---------------|
-|Energy interaction|       yes        |    yes            |
-|Data interaction  |       no         |    yes             |
+|Energy interaction|       no       |    no           |
+|Data interaction  |       yes         |    yes             |
 |Material interaction|       yes       |    no              |
 |Spatial interaction |      no          |   no              |
-  subsystem 2 is shoe detection and subsystem 3 is notifier
-Explanation: 
+
+Explanation: There is a data interaction between subsystem 1 and 2 since after the shoe is sensed by the ultrasonic sensor the cleaning and polishing process should start automatically and hence there is a data interaction.there is a material interaction because the shoe that is sensed in the subsystem 2  should be handed over to subsystem 1 so that the cleaning and polishing process can start.there is a data interaction between subsystem 1 and 3 because after the cleaning and polishing process is completed  the notifier subsystem should notify the user  that the process is completed and when the polishing process is going on there is a data interaction between subsystem 1 and 3 because
                     
