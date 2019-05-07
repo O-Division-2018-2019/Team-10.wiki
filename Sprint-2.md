@@ -5,3 +5,38 @@ In this phase, there is an ultrasonic sensor used for the detection of the shoe.
 ## Fabrication Plan
 Here the shoe base is made of acrylic sheet. the acrylic sheet is cut by laser cutting and on the shoe base there is a clamp for supporting the shoe and finally, the acrylic sheet is sprayed with the black paint.
 ## Interaction aspects details after building
+## Program
+const int trigPin = 48;
+const int echoPin = 49;
+long duration;
+int distance;
+
+void setup()
+{
+  
+pinMode(trigPin, OUTPUT); 
+pinMode(echoPin, INPUT); 
+Serial.begin(9600); 
+
+}
+
+void loop()
+{
+
+digitalWrite(trigPin, LOW);
+delayMicroseconds(2);
+
+digitalWrite(trigPin, HIGH);
+delayMicroseconds(10);
+digitalWrite(trigPin, LOW);
+
+duration = pulseIn(echoPin, HIGH);
+
+distance= duration*0.034/2;
+
+if(distance==5)
+{
+  //if true then the machine starts 
+}
+
+}
