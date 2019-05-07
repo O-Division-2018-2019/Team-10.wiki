@@ -1,3 +1,3 @@
 # Sprint 2
-## Subsystem name:notifier
+## Subsystem name:
 ## Building Phase
