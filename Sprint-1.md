@@ -6,9 +6,9 @@ Here in this phase, there are two racks and six pinions. one rack and three pini
 ## Fabrication Plan
 The racks and pinions and the motors used to slide and move the rack forward and backwards  fixed to the acrylic sheet. the acrylic sheet is cut by laser cutting and finally the acrylic sheet is sprayed with black paint
  
-### Interaction aspects details after building
+## Interaction aspects details after building
 
  There is a data interaction between cleaning polishing and sensing the shoe since after the shoe is sensed by the ultrasonic sensor the cleaning and polishing process should start automatically and hence there is a data interaction.there is a material interaction because the shoe that is sensed in the sensing the shoe phase  should be handed over to  cleaning polishing so that the cleaning and polishing process can start.there is a data interaction between cleaning polishing and notifier because after the cleaning and polishing process is completed  the notifier  should notify the user  that the process is completed and when the polishing process is going on there is a data interaction between cleaning polishing 
  and notifier because
- ### Program 
+ ## Program 
                    
