@@ -11,13 +11,13 @@ The racks and pinions and the motors used to slide and move the rack forward and
  There is a data interaction between cleaning polishing and sensing the shoe since after the shoe is sensed by the ultrasonic sensor the cleaning and polishing process should start automatically and hence there is a data interaction.there is a material interaction because the shoe that is sensed in the sensing the shoe phase  should be handed over to  cleaning polishing so that the cleaning and polishing process can start.there is a data interaction between cleaning polishing and notifier because after the cleaning and polishing process is completed  the notifier  should notify the user  that the process is completed and when the polishing process is going on there is a data interaction between cleaning polishing and the notifier as the notifier should notify that the polishing process is going on.
  
  ## Program 
- #include<Servo.h>
+ include<Servo.h>
 Servo s1,s2;
 int i,j;
 void setup() 
 {
 
-pinMode(12,OUTPUT);
+pinMode(12,OUTPUT);              
 pinMode(11,OUTPUT);
 pinMode(10,OUTPUT);
 pinMode(9,OUTPUT);
