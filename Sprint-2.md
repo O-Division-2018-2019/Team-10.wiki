@@ -5,6 +5,7 @@ In this phase, there is an ultrasonic sensor used for the detection of the shoe.
 ## Fabrication Plan
 Here the shoe base is made of acrylic sheet. the acrylic sheet is cut by laser cutting and on the shoe base there is a clamp for supporting the shoe and finally, the acrylic sheet is sprayed with the black paint.
 ## Interaction aspects details after building
+There is a data interaction between cleaning polishing and sense the shoe because only after the shoe is sensed the cleaning and polishing process should start and there
 ## Program
 const int trigPin = 48;
 const int echoPin = 49;
