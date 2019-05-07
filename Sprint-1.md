@@ -12,9 +12,9 @@ The racks and pinions and the motors used to slide and move the rack forward and
  
  ## Program 
  #include<Servo.h>
-Servo s1,s2;
-int i,j;
-void setup() 
+ Servo s1,s2;
+ int i,j;
+ void setup() 
 {
 
 pinMode(12,OUTPUT);              
