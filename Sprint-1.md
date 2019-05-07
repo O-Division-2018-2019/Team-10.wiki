@@ -17,8 +17,10 @@ The racks and pinions and the motors used to slide and move the rack forward and
  void setup() 
 {
 
-pinMode(12,OUTPUT);              
+pinMode(12,OUTPUT);
+              
 pinMode(11,OUTPUT);
+
 pinMode(10,OUTPUT);
 pinMode(9,OUTPUT);
 pinMode(8,OUTPUT);
