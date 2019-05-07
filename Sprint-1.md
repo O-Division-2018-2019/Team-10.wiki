@@ -12,8 +12,11 @@ The racks and pinions and the motors used to slide and move the rack forward and
  
  ## Program 
  #include<Servo.h>
+
  Servo s1,s2;
+
  int i,j;
+
  void setup() 
 {
 
@@ -22,26 +25,44 @@ pinMode(12,OUTPUT);
 pinMode(11,OUTPUT);
 
 pinMode(10,OUTPUT);
+
 pinMode(9,OUTPUT);
+
 pinMode(8,OUTPUT);
+
 pinMode(7,OUTPUT);
+
 pinMode(6,OUTPUT);
+
 pinMode(5,OUTPUT);
+
 pinMode(4,OUTPUT);
+
 pinMode(52,OUTPUT);
+
 pinMode(50,OUTPUT);
+
 s1.attach(3);
+
 s2.attach(2);
 
 
 digitalWrite(12,HIGH);
+
 digitalWrite(11,HIGH);
+
 digitalWrite(10,HIGH);
+
 digitalWrite(9,HIGH);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(7,HIGH);
+
 digitalWrite(6,LOW);
+
 s1.write(180);
+
 s2.write(180);
 
 
@@ -52,14 +73,23 @@ void loop()
 {
   
 delay(3000);
-s1.write(65);  
+
+s1.write(65);
+  
 digitalWrite(4,HIGH);//buzz
+
 delay(100);
+
 digitalWrite(4,LOW);
+
 delay(100);
+
 digitalWrite(4,HIGH);//buzz
+
 delay(100);
+
 digitalWrite(4,LOW);
+
 delay(100);
 
 
@@ -67,82 +97,134 @@ delay(100);
 
 
 digitalWrite(8,LOW);
+
 digitalWrite(7,HIGH);
+
 delay(3300);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(7,HIGH);
 
 
 
 
 digitalWrite(7,LOW);
+
 digitalWrite(8,HIGH);
+
 delay(3000);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(7,HIGH);
 
 digitalWrite(6,HIGH);
 
 digitalWrite(9,LOW);
+
 digitalWrite(10,HIGH);
+
 delay(17900);
+
 digitalWrite(9,HIGH);
+
 digitalWrite(10,HIGH);
 
 digitalWrite(6,LOW);
 
 digitalWrite(8,LOW);
+
 digitalWrite(7,HIGH);
+
 delay(3000);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(7,HIGH);
+
 
 digitalWrite(12,LOW);
+
 digitalWrite(11,HIGH);
+
 delay(4950);
+
 digitalWrite(12,HIGH);
+
 digitalWrite(11,HIGH);
+
 
 digitalWrite(10,LOW);
-digitalWrite(9,HIGH);
-delay(9100);
-digitalWrite(10,HIGH);
+
 digitalWrite(9,HIGH);
 
+delay(9100);
+
+digitalWrite(10,HIGH);
+
+digitalWrite(9,HIGH);
+
+
 digitalWrite(7,LOW);
+
 digitalWrite(8,HIGH);
+
 delay(400);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(7,HIGH);
+
 
 
 
 
 digitalWrite(6,HIGH);
+
 delay(4000);
+
 digitalWrite(6,LOW);
 
+
 digitalWrite(8,LOW);
-digitalWrite(7,HIGH);
-delay(1000);
-digitalWrite(8,HIGH);
+
 digitalWrite(7,HIGH);
 
+delay(1000);
+
+digitalWrite(8,HIGH);
+
+digitalWrite(7,HIGH);
+
+
 digitalWrite(10,LOW);
+
 digitalWrite(9,HIGH);
+
 delay(8600);
+
 digitalWrite(10,HIGH);
+
 digitalWrite(9,HIGH);
+
 
 
 digitalWrite(12,LOW);
+
 digitalWrite(11,HIGH);
+
 delay(4780);
+
 digitalWrite(12,HIGH);
+
+
 digitalWrite(11,HIGH);
 
 digitalWrite(7,LOW);
+
 digitalWrite(8,HIGH);
+
 delay(3000);
 digitalWrite(8,HIGH);
 digitalWrite(7,HIGH);
