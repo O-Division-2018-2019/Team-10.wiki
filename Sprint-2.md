@@ -8,15 +8,20 @@ Here the shoe base is made of acrylic sheet. the acrylic sheet is cut by laser c
 There is a data interaction between cleaning polishing and sense the shoe because only after the shoe is sensed the cleaning and polishing process should start and .there is a material interaction because the shoe that is sensed in the sensing the shoe phase should be handed over to cleaning polishing so that the cleaning and polishing process can start.there is a data interaction between detection of the shoe and the notifier because as soon as the shoe is detected the notifier should notify that the shoe is getting ready for the cleaning and polishing process
 ## Program
 const int trigPin = 48;
+
 const int echoPin = 49;
+
 long duration;
+
 int distance;
 
 void setup()
 {
   
 pinMode(trigPin, OUTPUT); 
-pinMode(echoPin, INPUT); 
+
+pinMode(echoPin, INPUT);
+ 
 Serial.begin(9600); 
 
 }
@@ -25,17 +30,25 @@ void loop()
 {
 
 digitalWrite(trigPin, LOW);
+
 delayMicroseconds(2);
 
+
 digitalWrite(trigPin, HIGH);
+
 delayMicroseconds(10);
+
 digitalWrite(trigPin, LOW);
+
 
 duration = pulseIn(echoPin, HIGH);
 
+
 distance= duration*0.034/2;
 
+
 if(distance==5)
+
 {
   //if true then the machine starts 
 }
