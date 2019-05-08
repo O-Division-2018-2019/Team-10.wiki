@@ -491,4 +491,5 @@ s1.write(180);
 }
 Built subsystam photo
  ![cleaning](https://user-images.githubusercontent.com/47131221/57346928-2144a980-716e-11e9-905d-337865e48a2f.PNG)
-                
+## Functionality test
+the rack and pinion is cleaning and polishing the sides of the shoe completely and is able to take the polish.                
