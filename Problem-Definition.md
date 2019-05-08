@@ -22,7 +22,6 @@
 |Do you want to reduce the time of the operation?|
 ||**Identifying the constraints**|
 |What will be the sizes it can polish?||
-|What should be the size of the machine?||
 |What is the time required to complete the project?|
 |What should be the weight of the machine?||
 ||**Establish functions**|
@@ -30,7 +29,7 @@
 |	Do you want some information about when to get a new polish box?|
 |	Do you want the machine to have a display board to display some needful information like time remaining and others?||
 |	Do you want any notification after the completion of the polishing process?||
-|Do you want the machine to have a power backup?||
+
 
 ### Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 
@@ -45,14 +44,12 @@
 |5.	Every person wants his work to be done faster so it’s better to reduce the time of the operation	|Reduce the time of operation|
 |6.	Combining the operation like cleaning and polishing can lead to better results	|Improve shining of the shoe|
 |7.	It should last long	|Durability|
-|8.	It should be of some avg. size	|28 * 8 * 10 inch in dimension|
-|9.  It should be of some avg. weight	| 4kg|
-|10. Time required to complete the project	|50 days or less|
-|11.   Power backup so that it can be used when there is a power cut down	|Machine should have a power backup.|
-|12.  Warning about when the posih box is going empty 	|Yes the machine should give a warning|
-|13. Display the time remaining for the polish to get completed.|Yes a display is quiet necessary to display the ETR.|
-|14. Automated startup|	Yes it should start automatically when a shoe is detected on it|
-|15. Notification after the completion of the polishing process.	|The user should get notified after the completion of the polishing process.|
+|8.  It should be of some avg. weight	| 4kg|
+|9. Time required to complete the project	|50 days or less|
+|10.  Warning about when the posih box is going empty 	|Yes the machine should give a warning|
+|11. Display the time remaining for the polish to get completed.|Yes a display is quiet necessary to display the ETR.|
+|12. Automated startup|	Yes it should start automatically when a shoe is detected on it|
+|13. Notification after the completion of the polishing process.	|The user should get notified after the completion of the polishing process.|
 
 ### 1.1	Prepare a list of design objective
 
@@ -99,18 +96,18 @@ Based on the information gathered through interaction with client, initial surve
 
 ### 1.3 Identify constraints
 
-1.	The size of the machine should not exceed this dimension  i.e.  28 * 8 * 10 inch.
 
-2.	The weight of the machine should not exceed 4kg.
 
-3.      The project cost must not exceed Rupees 5000
+1.	The weight of the machine should not exceed 4kg.
 
-4.	The time required to complete the project should be less than 50 days
+2.      The project cost must not exceed Rupees 6000
+
+3.	The time required to complete the project should be less than 50 days
 
 
 ### Revised Problem definition(1.2):
  
-### "Design a shoe polishing machine which is affordable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning. The size of the machine should not exceed the dimension 28*8*10 inches, weight of the machine should not exceed 4kg and time required to complete the project should be less than 50 days and the project should not cost more than Rs. 5000."
+### "Design a shoe polishing machine which is affordable and which has reduced material waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning. weight of the machine should not exceed 4kg and time required to complete the project should be less than 50 days and the project should not cost more than Rs. 6000."
 
 ### 1.4 Establish functions 
 A specific action that a designed device or system is expected to do (perform). Functions should consider ‘what’ the product does (the problem) and not ‘how’ it does it (solution). 
@@ -123,11 +120,11 @@ A function involves the following two components.
 2.	The machine should give a notification when polish box is about to go empty.
 3.	The machine should start automatically when the shoe is placed on it.
 4.	The machine should display the time remaining for the completion of the polishing process.
-5.      The machine should have a power backup to work in times of power shut down.
+
 
 ### Revised Problem definition: 
 
-### "Design a shoe polishing machine which is affordable and which has reduced material  waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning. The size of the machine should not exceed the dimension 28*8*10 inches, weight of the machine should not exceed 4kg and time required to complete the project should be less than 50 days and the project should not cost more than Rs. 5000.The machine should notify the user after completion of the polishing process and The machine should give a notification when polish box is about to go empty. The machine should start automatically when the shoe is placed on it and it should also display the time remaining for the completion of the polishing process and also the machine should have a power backup to work in times of power shut down."
+### "Design a shoe polishing machine which is affordable and which has reduced material  waste and damage along with reduced time of operation and human effort with improved quality of polishing and shinning. weight of the machine should not exceed 4kg and time required to complete the project should be less than 50 days and the project should not cost more than Rs. 6000.The machine should notify the user after completion of the polishing process and The machine should give a notification when polish box is about to go empty. The machine should start automatically when the shoe is placed on it and it should also display the time remaining for the completion of the polishing process ."
 
 
  
