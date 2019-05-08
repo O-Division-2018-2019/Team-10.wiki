@@ -226,83 +226,125 @@ digitalWrite(7,LOW);
 digitalWrite(8,HIGH);
 
 delay(3000);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(7,HIGH);
 
 digitalWrite(6,HIGH);
 
 digitalWrite(9,LOW);
+
 digitalWrite(10,HIGH);
+
 delay(17700);
+
 digitalWrite(9,HIGH);
+
 digitalWrite(10,HIGH);
 
 digitalWrite(6,LOW);
 
 digitalWrite(8,LOW);
+
 digitalWrite(7,HIGH);
+
 delay(3000);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(7,HIGH);
 
 
 
 digitalWrite(11,LOW);
+
 digitalWrite(12,HIGH);
+
 delay(9420);
+
 digitalWrite(12,HIGH);
+
 digitalWrite(11,HIGH);//end of cleaning                                                 
 
 
 s2.write(100); //apply polish
+
 delay(1200);
 
 digitalWrite(6,HIGH);
+
 delay(500);
+
 digitalWrite(6,LOW);
 
 s2.write(180);
 
 digitalWrite(10,LOW);// back to initial position
+
 digitalWrite(9,HIGH);
+
 delay(17500);
+
 digitalWrite(9,HIGH);
+
 digitalWrite(10,HIGH);
 
+
 digitalWrite(7,LOW); //from first
+
 digitalWrite(8,HIGH);
+
 delay(3000);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(7,HIGH);
+
 
 digitalWrite(6,HIGH);
 
 digitalWrite(9,LOW);
+
 digitalWrite(10,HIGH);
+
 delay(17700);
+
 digitalWrite(9,HIGH);
+
 digitalWrite(10,HIGH);
 
 digitalWrite(6,LOW);
 
 digitalWrite(8,LOW);
+
 digitalWrite(7,HIGH);
+
 delay(2900);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(7,HIGH);
 
 digitalWrite(12,LOW);
+
 digitalWrite(11,HIGH);
+
 delay(5050);
+
 digitalWrite(12,HIGH);
+
 digitalWrite(11,HIGH);
                                   // POLISHONCE AGAIN
 
 s2.write(100); //apply polish
+
 delay(1500);
 
 digitalWrite(6,HIGH);
+
 delay(100);
+
 digitalWrite(6,LOW);
 
 s2.write(180);
@@ -310,76 +352,122 @@ s2.write(180);
 
 
 digitalWrite(10,LOW);
+
 digitalWrite(9,HIGH);
+
 delay(8900);
+
 digitalWrite(10,HIGH);
+
 digitalWrite(9,HIGH);
 
 digitalWrite(7,LOW);
+
 digitalWrite(8,HIGH);
+
 delay(400);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(7,HIGH);
 
 
 
 
 digitalWrite(6,HIGH);
+
 delay(4000);
+
 digitalWrite(6,LOW);
 
 digitalWrite(8,LOW);
+
 digitalWrite(7,HIGH);
+
 delay(5000);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(7,HIGH);
 
 digitalWrite(10,LOW);
+
 digitalWrite(9,HIGH);
 delay(8700);
+
 digitalWrite(10,HIGH);
+
 digitalWrite(9,HIGH);
 
 
 digitalWrite(12,LOW);
-digitalWrite(11,HIGH);
-delay(4760);
-digitalWrite(12,HIGH);
+
 digitalWrite(11,HIGH);
 
+delay(4760);
+
+digitalWrite(12,HIGH);
+
+digitalWrite(11,HIGH);
+
+
 digitalWrite(7,LOW);
+
 digitalWrite(8,HIGH);
+
 delay(2900);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(7,HIGH);
 
 digitalWrite(6,HIGH);
 
 digitalWrite(9,LOW);
+
 digitalWrite(10,HIGH);
+
 delay(17600);
+
 digitalWrite(9,HIGH);
+
 digitalWrite(10,HIGH);
 
 digitalWrite(6,LOW);
 
 digitalWrite(8,LOW);
+
 digitalWrite(7,HIGH);
+
 delay(3000);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(7,HIGH);
 
 digitalWrite(10,LOW);
+
 digitalWrite(9,HIGH);
+
 delay(17600);
+
 digitalWrite(9,HIGH);
+
+
 digitalWrite(10,HIGH);
 
+
 digitalWrite(11,LOW);
+
 digitalWrite(12,HIGH);
+
 delay(9900);
+
 digitalWrite(12,HIGH);
+
+
 digitalWrite(11,HIGH);
+
 
 
 
